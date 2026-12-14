@@ -1,13 +1,13 @@
-# 🌤️ Weather Forecast Dashboard
+#  Weather Forecast Dashboard
 
 Веб-приложение прогноза погоды в реальном времени с прогнозом на 10 дней, умными рекомендациями по выбору одежды (**What to Wear**), поиском городов и поддержкой тёмной/светлой тем.
 
-🔗 **Демо сайта (GitHub Pages):** [https://adilkhan-dev-h.github.io/wether/](https://adilkhan-dev-h.github.io/wether/)  
-🎨 **Дизайн-макет (Figma):** [Открыть проект в Figma](https://www.figma.com/design/lezbmODLr60lFdguEqAiNr/Weather-Forecast-Dashboard--Community---Copy-?node-id=0-1&p=f&t=nnulndQsQGhz1lK9-0)
+ **Демо сайта (GitHub Pages):** [https://adilkhan-dev-h.github.io/wether/](https://adilkhan-dev-h.github.io/wether/)  
+ **Дизайн-макет (Figma):** [Открыть проект в Figma](https://www.figma.com/design/lezbmODLr60lFdguEqAiNr/Weather-Forecast-Dashboard--Community---Copy-?node-id=0-1&p=f&t=nnulndQsQGhz1lK9-0)
 
 ---
 
-## ✨ Основные возможности
+##  Основные возможности
 
 - **Текущая погода в реальном времени:** температура, ощущаемая температура (*Feels like*), состояние неба и погодные иконки по кодам WMO.
 - **Показатели дня (*Today's Highlight*):**
@@ -28,7 +28,7 @@
 
 ---
 
-## 🛠️ Технологический стек
+##  Технологический стек
 
 - **HTML5** — семантическая разметка страницы (`index.html`)
 - **CSS3** — CSS-переменные для тем оформления, Grid/Flexbox-сетки, адаптивность (`style.css`)
@@ -38,7 +38,7 @@
 
 ---
 
-## 🌐 Используемые API
+##  Используемые API
 
 1. **Open-Meteo Forecast API** (`api.open-meteo.com/v1/forecast`) — получение текущей погоды, ежедневного прогноза на 10 дней и данных по избранным городам.
 2. **Open-Meteo Geocoding API** (`geocoding-api.open-meteo.com/v1/search`) — поиск городов и получение их координат (`latitude`, `longitude`).
@@ -48,7 +48,7 @@
 
 ---
 
-## 📁 Структура проекта
+##  Структура проекта
 
 ```text
 wether/
@@ -61,7 +61,7 @@ wether/
 
 ---
 
-## 🚀 Запуск проекта локально
+##  Запуск проекта локально
 
 1. Клонируйте репозиторий:
    ```bash
@@ -75,7 +75,7 @@ wether/
 
 ---
 
-## 👤 Автор
+##  Автор
 
 - **Тургуналиев Адилхан** — группа **CSC-25**, Ala-Too International University
-- GitHub: [@adilkhan-dev-h](https://github.com/adilkhan-dev-h)
+
